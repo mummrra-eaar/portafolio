@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Desarrollo Web</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi" class="btn-nav">Sobre mí</a></li>
+                <li><a href="#proyectos" class="btn-nav">Proyectos</a></li>
+                <li><a href="#intereses" class="btn-nav">Temas de interés</a></li>
+                <li><a href="#contacto" class="btn-nav btn-nav-primario">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="header-contenido">
+            <div class="header-texto">
+                <h1>Portafolio de Desarrollo Web</h1>
+                <p>Proyectos, habilidades y medios de contacto</p>
+            </div>
+            <div class="header-foto">
+                <img src="./fotos/fotoalejo.png" alt="Foto de perfil">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre-mi" class="bloque">
+            <div class="bloque-header">
+                <span class="bloque-pill">Perfil</span>
+                <h2>Sobre mí</h2>
+            </div>
+            <div>
+                <p>Tecnólogo en Análisis y Desarrollo de Software en formación, con estudios previos en Control de la Seguridad Digital. Mis intereses se centran en crear soluciones web, implementar plataformas de e-commerce eficientes y desarrollar aplicaciones seguras y responsivas que resuelvan problemas reales.</p>
+            </div>
+        </section>
+
+        <section id="proyectos" class="bloque">
+            <div class="bloque-header">
+                <span class="bloque-pill">Portafolio</span>
+                <h2>Proyectos</h2>
+            </div>
+            <div>
+                <div class="proyectos-row">
+                    <article>
+                        <h3>Desarrollo Web</h3>
+                        <p>Implementación de sitios modernos utilizando HTML5, CSS3, JavaScript y diseño responsive.</p>
+                        <button id="btn-desarrollo">Ver proyectos de Desarrollo</button>
+                    </article>
+                    <article>
+                        <h3>Ecommerce</h3>
+                        <p>Plataforma de ventas tecnológicas con automatización y gestión eficiente para usuarios y administradores.</p>
+                        <button id="btn-ecommerce">Ver proyectos de Ecommerce</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="intereses" class="bloque">
+            <div class="bloque-header">
+                <span class="bloque-pill">Skills</span>
+                <h2>Temas de interés</h2>
+            </div>
+            <div>
+                <div class="grid-intereses">
+                    <div class="card-skill">
+                        <img src="./fotos/html.png" alt="HTML">
+                        <h3>HTML5</h3>
+                        <div class="barra-container">
+                            <div class="barra">
+                                <div class="nivel" data-nivel="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-skill">
+                        <img src="./fotos/css.png" alt="CSS">
+                        <h3>CSS3</h3>
+                        <div class="barra-container">
+                            <div class="barra">
+                                <div class="nivel" data-nivel="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-skill">
+                        <img src="./fotos/js.png" alt="JavaScript">
+                        <h3>JavaScript</h3>
+                        <div class="barra-container">
+                            <div class="barra">
+                                <div class="nivel" data-nivel="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-skill">
+                        <img src="./fotos/e-commerce.png" alt="Ecommerce">
+                        <h3>Ecommerce</h3>
+                        <div class="barra-container">
+                            <div class="barra">
+                                <div class="nivel" data-nivel="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO ORIGINAL MANTENIDA + FORMULARIO AGREGADO -->
+        <section id="contacto" class="bloque">
+            <div class="bloque-header">
+                <span class="bloque-pill">Contactos</span>
+                <h2>Hablemos</h2>
+            </div>
+            <div>
+                <p><strong>Canales de comunicación</strong></p>
+                
+                <!-- FORMULARIO NUEVO AL LADO DE LOS BOTONES -->
+                <div class="contacto-container">
+                    <!-- FORMULARIO DE CONTACTO -->
+                    <form id="contacto-form" class="formulario-contacto">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-enviar">Enviar</button>
+                    </form>
+
+                    <!-- BOTONES ORIGINALES MANTENIDOS -->
+                    <div class="contacto-botones">
+                        <button class="btn-contacto whatsapp" id="btn-whatsapp" aria-label="WhatsApp">
+                            <img src="./fotos/whatsapp.png" alt="WhatsApp">
+                        </button>
+                        <button class="btn-contacto gmail" id="btn-email" aria-label="Correo electrónico">
+                            <img src="./fotos/gmail.png" alt="Gmail">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Portafolio de Desarrollo Web</p>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
